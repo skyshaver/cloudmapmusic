@@ -81,6 +81,28 @@ body {
   padding: 10px;
 }
 
+.splash-video {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.cta-album {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.cta-album img {
+  width: 200px;
+}
+
+.cta-text {
+  width: 700px;
+  display: inline-block;
+}
+
 @media (max-width: 768px) {
   .header {
     flex-direction: column;
