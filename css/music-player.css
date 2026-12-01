@@ -22,6 +22,44 @@
   box-sizing: border-box;
 }
 
+.header {
+  display: flex;
+  justify-content: space-between;
+  font-family: "Space Mono", sans-serif;
+  background: black;
+  color: white;
+  line-height: 1.6;
+  align-items: center;
+  padding: 20px;
+}
+
+.header .logo {
+  width: 80px;
+}
+
+.header .header-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.header .header-right i {
+  margin-right: 5px;
+}
+
+.header .header-right a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.header .header-right a:hover {
+  color: purple;
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+
 body {
   background-color: var(--app-background-color);
   color: var(--primary-color);
@@ -42,7 +80,7 @@ ul {
 }
 
 .container {
-  margin-top: 10px;
+  margin-top: 30px;
   display: flex;
   flex-direction: column;
   justify-content: center;
